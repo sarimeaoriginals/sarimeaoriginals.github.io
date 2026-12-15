@@ -360,3 +360,6 @@ ul,ol{margin:0;padding:0}
 .sample img{width:100%;height:auto;display:block}
 .sample span{display:block;padding:10px 12px;font-size:.85rem;font-weight:600;color:var(--green-800);border-top:1px solid var(--line);background:var(--green-50)}
 @media (max-width:760px){.samples{grid-template-columns:1fr 1fr;gap:12px}.sample span{font-size:.78rem;padding:8px 10px}}
+
+/* keep anchored sections clear of the sticky header */
+.section[id],section[id]{scroll-margin-top:104px}
