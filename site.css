@@ -110,14 +110,16 @@ ul,ol{margin:0;padding:0}
 .hero-art img{border-radius:6px}
 .hero-art .cover{width:52%;max-width:280px;position:relative;z-index:2;box-shadow:var(--shadow-lg)}
 .hero-art .side{position:absolute;top:50%;width:40%;max-width:205px;box-shadow:var(--shadow-md);opacity:.97}
-.hero-art .side.left{left:0;transform:translateY(-50%) rotate(-6deg)}
-.hero-art .side.right{right:0;transform:translateY(-50%) rotate(6deg)}
+.hero-art .side.left{left:10px;transform:translateY(-50%) rotate(-6deg)}
+.hero-art .side.right{right:10px;transform:translateY(-50%) rotate(6deg)}
 @media (max-width:860px){
   .hero{padding:36px 0 44px}
   .hero-grid{grid-template-columns:1fr;gap:30px}
   .hero-art{order:-1;margin-bottom:4px;aspect-ratio:1/0.8}
-  .hero-art .cover{width:50%;max-width:230px}
-  .hero-art .side{width:37%;max-width:165px}
+  .hero-art .cover{width:48%;max-width:215px}
+  .hero-art .side{width:33%;max-width:150px}
+  .hero-art .side.left{left:16px}
+  .hero-art .side.right{right:16px}
 }
 
 /* Trust strip */
