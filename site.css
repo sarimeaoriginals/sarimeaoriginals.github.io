@@ -352,3 +352,11 @@ ul,ol{margin:0;padding:0}
 .doc .btn{text-decoration:none}
 .doc .btn-primary,.doc .btn-wa{color:#fff}
 .doc .btn-outline{color:var(--green-800)}
+
+/* Sample pages strip */
+.samples{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sample{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .2s,box-shadow .2s}
+.sample:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
+.sample img{width:100%;height:auto;display:block}
+.sample span{display:block;padding:10px 12px;font-size:.85rem;font-weight:600;color:var(--green-800);border-top:1px solid var(--line);background:var(--green-50)}
+@media (max-width:760px){.samples{grid-template-columns:1fr 1fr;gap:12px}.sample span{font-size:.78rem;padding:8px 10px}}
