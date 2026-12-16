@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sarimeaoriginals.github.io/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://sarimeaoriginals.github.io/cover-islamer.webp</image:loc></image:image>
@@ -12,43 +12,59 @@
   </url>
   <url>
     <loc>https://sarimeaoriginals.github.io/book-islamer-taale-bigyan.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/cover-islamer-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/cover-islamer-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/cover-islamer-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/sample-islamer-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/sample-islamer-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/sample-islamer-3.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://sarimeaoriginals.github.io/book-torikay-noksbondi-mujaddedi.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/cover-torikay-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/cover-torikay-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/cover-torikay-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/sample-torikay-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/sample-torikay-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/sample-torikay-3.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://sarimeaoriginals.github.io/book-voice-up.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/cover-voiceup.webp</image:loc></image:image>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/sample-voiceup-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/sample-voiceup-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://sarimeaoriginals.github.io/sample-voiceup-3.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://sarimeaoriginals.github.io/contact-us.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://sarimeaoriginals.github.io/privacy-policy.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://sarimeaoriginals.github.io/terms-and-conditions.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://sarimeaoriginals.github.io/refund-policy.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
