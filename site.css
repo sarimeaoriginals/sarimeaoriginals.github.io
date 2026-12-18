@@ -387,3 +387,9 @@ ul,ol{margin:0;padding:0}
 
 /* keep anchored sections clear of the sticky header */
 .section[id],section[id]{scroll-margin-top:104px}
+
+/* Promo video */
+.promo-frame{max-width:920px;margin:0 auto;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--green-900);box-shadow:var(--shadow-md)}
+.promo-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--green-900)}
+.promo .section-head{margin-bottom:24px}
+@media (max-width:520px){.promo-frame{border-radius:var(--radius-sm)}.promo .section-head{margin-bottom:18px}}
